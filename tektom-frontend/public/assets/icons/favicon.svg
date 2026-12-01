@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- PLACEHOLDER favicon (matches the placeholder logo mark). Replace with an icon made from your real logo. -->
+  <rect width="32" height="32" rx="6" fill="#008C8C"/>
+  <path d="M9 10h14M16 10v14" stroke="#fff" stroke-width="3.5" stroke-linecap="square" fill="none"/>
+</svg>
